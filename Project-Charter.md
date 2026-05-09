@@ -1,4 +1,4 @@
-# Project Charter //NaRith
+# Project Charter "Farmers_Market_Bot"//NaRith
 
 ## 1. Problem Statement
 Describe the specific "pain point" your chosen SME faces. Why do they need a Telegram bot instead of a website or app?
