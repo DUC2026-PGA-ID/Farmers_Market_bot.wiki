@@ -17,16 +17,6 @@ This section defines the core user groups identified during the discovery phase.
 * **User B:** [Insert title/background of Seller B]
 * **User C:** [Insert title/background of Seller C]
 
-### 1.2 Persona: Buyer
-
-* **Description:** End-users searching for, purchasing, or interacting with listings.
-* **Key Attributes:** [e.g., mobile-first, convenience-driven, values secure payments]
-* **Interview Cohort:**
-
-* **User A:** [Insert title/background of Buyer A]
-* **User B:** [Insert title/background of Buyer B]
-* **User C:** [Insert title/background of Buyer C]
-
 ---
 
 ## 2. User Interview Insights & Pain Points
@@ -39,24 +29,12 @@ This section defines the core user groups identified during the discovery phase.
 * **User B:** "[Insert direct quote or key observation about Seller B's needs/pain points]"
 * **User C:** "[Insert direct quote or key observation about Seller C's needs/pain points]"
 
-### 2.2 Buyer Insights
-
-* **User A:** "[Insert direct quote or key observation about Buyer A's needs/pain points]"
-* **User B:** "[Insert direct quote or key observation about Buyer B's needs/pain points]"
-* **User C:** "[Insert direct quote or key observation about Buyer C's needs/pain points]"
 
 ---
 
 ## 3. Functional Feature Summary
 
 This section translates user needs into high-level features, structured by user role.
-
-### 3.1 Buyer Features
-
-| Feature ID | Feature Name | Description | Priority (High/Med/Low) |
-| --- | --- | --- | --- |
-| **REQ-B01** | [Feature Name] | As a Buyer, I want to [...] so that I can [...]. | High |
-| **REQ-B02** | [Feature Name] | As a Buyer, I want to [...] so that I can [...]. | Medium |
 
 ### 3.2 Seller Features
 
