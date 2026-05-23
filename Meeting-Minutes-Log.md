@@ -1,4 +1,20 @@
 # Meeting Minutes Log
+* **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
+* **Status:** Phase 2 Audit
+**Decisions Made:**
+* Decided to implement **Daily Price and Weather Tracking** to help farmers monitor market fluctuations and plan harvests.
+* Decided to develop a **Fast Buyer-Matching System** to help farmers sell crops quickly and prevent spoilage.
+* Decided to build a **Verified Buyer Directory** with contact details and **Farm-Pickup Logistics** to prevent scams and facilitate direct sales.
+* Decided to add a **Province-Level Price Comparison** tool with **Push Notifications** to ensure transparent market rates for traders.
+* Decided to integrate **Map Navigation** for transport routing and a **B-Grade Retail Option** to reduce crop waste.
+
+**Action Items:**
+* **[SENG KOEMNAN]:** Conducted interviews and documented requirements for the **Mango Farmer** persona, identifying needs for Map integration, a B-grade retail option, and verified buyer identities to prevent scams. *Next Steps:* Finish the Wiki setup, Kanban Board, and README.md.
+* **[HENG MINOU]:** Conducted interviews and documented requirements for the **Rice Trader** persona, focusing on province-level price comparisons, push notifications, and verified buyer information. *Next Steps:* Set up the Home-Wiki and collaborate with Sovanrith to finalize the Project Charter-Wiki.
+* **[SOK SOVANRITH]:** Conducted interviews and documented requirements for the **Corn Crop** persona, focusing on weather tracking and daily price fluctuation monitoring. *Next Steps:* Draft the Project Charter-Wiki.
+* **[REAM RITHY]:** Conducted interviews and documented requirements for the **Chili Crop** persona, focusing on the need for rapid buyer-matching to prevent crop spoilage. *Next Steps:* Draft the Stakeholder Analysis-Wiki.
+* **[ROEUNG BUNHENG]:** Conducted interviews and documented requirements for the **Watermelon Crop** persona, highlighting the need for middlemen contact details and direct farm pickups.
+
 
 ## Week 6: [05/16/2026] - Project Realignment
 * **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
