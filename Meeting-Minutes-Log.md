@@ -1,5 +1,5 @@
 # Meeting Minutes Log
-## Week 7: [05/23/2026] -User Map
+## Week 7: [05/23/2026] User Story Map
 * **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
 * **Status:** Phase 2 Audit
 **Decisions Made:**
