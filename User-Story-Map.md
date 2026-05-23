@@ -23,6 +23,19 @@ This section defines the core user groups identified during the discovery phase.
 Finding daily rice price information is not easy, as there is no clear and reliable source of information. Every day, I have to ask around for updates from other people, or contact mills and rice purchasing locations one by one to inquire about prices. However, the prices I get from different places are not the same, and often I cannot tell which one reflects the true market value.
 Additionally, I want to know rice prices across different provinces and regions, because some places buy at higher prices than others. But gathering this kind of information takes a lot of time, and it is hard to get in touch with the right people. Another important issue is that I need clear details about buyers or rice mills such as their business names, phone numbers, and exact locations so I can contact them easily and avoid being cheated or misled about prices. Sometimes, there are middlemen who lower the price or provide false information, which causes farmers and rice sellers to lose money. In particular, most farmers and rice traders are older people who are not very familiar with technology or searching for information online. As a result, they mostly rely on information from others, which is often unclear or outdated. I believe that if there were an application that could display clear, regularly updated daily rice prices, it would be a huge help. This app should be able to show prices by province and by individual rice mill, and also include clear information about buyers such as their phone numbers, locations, and the prices they are currently offering. Furthermore, it would be even more convenient for farmers and traders if the app could send notifications when rice prices rise or fall, and if it were easy to use on mobile phones and available in the Khmer language.]
 
+* **SENG KOEMNAN:[ mango farmer/I am a mango farmer. Every year, I have an abundant harvest, but the main difficulty I face is not knowing where to sell or who to contact to buy my produce when I have a large yield. Furthermore, because I have a large quantity of mangoes, I have to spend time contacting buyers and figuring out transportation to deliver the mangoes to them. This consumes a lot of my time and also requires me to spend my own personal money.
+
+If I had an App or a Telegram Bot, it would really help ease my burden. First, I want a feature to track market prices. Second, regarding buyers, I want to have access to many buyers so I can contact them to compare prices and see who offers the best rate for buying my entire harvest in bulk. This would make it easier to decide who to contact and sell to.
+
+Additionally, I want a feature for retail sales. Since I have a lot of crops, some are of high quality and some are lower quality. I want a place to retail the lower-quality (B-grade) mangoes to people who want to buy them, so I can still make some profit instead of just throwing them away.
+
+Another issue is transportation. If I contact a buyer and they require me to transport the produce to their location, it is very difficult due to geography. If we are far apart and I don't know their exact location, it's hard. Therefore, I need a Map feature to make it easy for me to travel to them, or for them to easily navigate and come pick up the crops from my farm.
+
+Lastly, regarding phone numbers and identities: I want all buyers on the platform to have registered phone numbers and clear identification. This will prevent me from being scammed or deceived by anonymous buyers and will give me much more confidence in using the application.
+
+In conclusion, if an app like this existed, it would make my life so much easier, cut down my expenses, and save me a lot of time. If this really existed, it would be incredibly good.] 
+
+
 ---
 
 ## 2. User Interview Insights & Pain Points
