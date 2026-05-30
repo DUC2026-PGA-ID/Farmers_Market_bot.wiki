@@ -1,4 +1,46 @@
 # Meeting Minutes Log
+
+# Meeting Minutes Log
+## Week 8: [05/30/2026] Milestone Deliverables & Compliance Review
+
+* **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
+* **Status:** Phase 2 – Week 8 Technical Checkpoint Preparation
+
+---
+
+### Decisions Made
+* Agreed to complete **GitHub Wiki - Architecture Page Update**: create a publication‑grade *Physical Entity‑Relationship Diagram* detailing **all tables, matching data types, exact primary/foreign keys, and specific relationship lines**, and embed it into the Architecture page as the official system design reference.
+* Agreed to implement **Repository DDL Script Verification**: develop a database schema creation script named `schema.sql`, store it strictly inside the `src/models/` repository path, and use it exclusively for database setup — **no manual or untracked GUI database creation is permitted**; all structure must be defined in version‑controlled code.
+* Agreed to deliver **Live Command Integration Demo**: build and test a `/view_catalog` bot command that **dynamically pulls live rows from the product table** and renders the data clearly inside the Telegram interface as an updated custom menu, proving real‑time database integration works end‑to‑end.
+* Agreed to perform **Agile Progress Verification**: fully update the GitHub Project Board with Sprint 3 columns (`To Do` / `In Progress` / `Done`), create cards for every database and development task, assign each card to the responsible developer, and **link each operational task directly back to verified developer assignments and commits** for full traceability.
+* Confirmed all deliverables must be published to GitHub Organization assets before the end of the lab session to meet checkpoint requirements.
+
+---
+
+### Action Items
+* **[SENG KOEMNAN]:** Lead **Architecture Page Update**: design the final Physical ERD covering all tables and relationships; ensure all data types and keys match the specification; upload the diagram to the Wiki and format the page to publication standard.  
+  *Next Steps:* Finalize diagram and publish to Architecture Wiki page.
+
+* **[SENG KOEMNAN]:** Lead **DDL Script Delivery**: write the full `schema.sql` creation script including all tables, constraints, indexes, and sample data; save at `src/models/schema.sql`, commit and push to the repository.  
+  *Next Steps:* Verify script runs successfully and is correctly committed.
+
+* **[SENG KOEMNAN]:** Lead **Live Command Implementation**: develop `/view_catalog` to connect to the database, fetch live records dynamically, and render them neatly in Telegram; test thoroughly to demonstrate dynamic domain reads.  
+  *Next Steps:* Prepare command for instructor demo.
+
+* **[HENG MINOU]:** Lead **Agile Board Management**: create Sprint 3 columns; add cards for *Architecture Update*, *Schema Creation*, *Command Development*, and *Verification*; assign each card to the correct member and link tasks to related commits/work.  
+  *Next Steps:* Ensure all cards are in correct column and assignments are visible.
+
+* **[SOK SOVANRITH]:** Review **ERD and schema.sql** for technical accuracy; confirm relationships, data types, and constraints are correctly defined and aligned with requirements.  
+  *Next Steps:* Sign off on design correctness.
+
+* **[REAM RITHY]:** Test **database initialization flow** using only the script — confirm no manual setup is required; validate `/view_catalog` correctly reflects live changes in the database.  
+  *Next Steps:* Report integration test results.
+
+* **[ROEUNG BUNHENG]:** Verify **traceability**: check every operational database task links back to a verified developer and repository history; ensure all deliverables are published in Organization assets.  
+  *Next Steps:* Confirm all compliance rules are met.
+
+
+
 ## Week 7: [05/23/2026] User Story Map
 * **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
 * **Status:** Phase 2 Audit
