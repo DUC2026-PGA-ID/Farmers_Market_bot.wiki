@@ -1,3 +1,5 @@
+
+<img width="1063" height="579" alt="photo_2026-05-30_15-14-54" src="https://github.com/user-attachments/assets/dc65be8d-2d12-4ea1-b3ce-db3d521c08de" />
 # Database Architecture & Design
 
 ## 1. Physical Entity-Relationship Diagram
