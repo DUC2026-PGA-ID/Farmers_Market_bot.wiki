@@ -1,6 +1,11 @@
-# Database Architecture & Physical ERD Specification
+# Database Architecture & Design
 
-## Table Definitions
+## 1. Physical Entity-Relationship Diagram
+<!-- ↓↓↓ YOUR IMAGE WILL APPEAR HERE ↓↓↓ -->
+
+---
+
+## 2. Table Definition Specification
 | Table Name       | Column Name         | Data Type         | Constraints                          | Relationship / Description                                  |
 |------------------|---------------------|-------------------|--------------------------------------|--------------------------------------------------------------|
 | **users**        | `user_id`           | INT               | PK, AUTO_INCREMENT                   | Unique Telegram user ID — **1:N** to `alerts`               |
@@ -8,11 +13,11 @@
 |                  | `full_name`         | VARCHAR(100)      | NOT NULL                             | Seller/Buyer full name                                       |
 |                  | `phone_number`      | VARCHAR(20)       | UNIQUE, NULLABLE                     | Verified contact number                                      |
 |                  | `created_at`        | DATETIME          | DEFAULT CURRENT_TIMESTAMP            | Account creation timestamp                                   |
-| **markets**      | `market_id`         | INT               | PK, AUTO_INCREMENT                   | Unique market ID — **1:N** to `price_records`                |
+| **markets**      | `market_id`         | INT               | PK, AUTO_INCREMENT                   | Unique market ID — **1:N** to `price_records` & `weather_logs` |
 |                  | `market_name`       | VARCHAR(100)      | NOT NULL                             | e.g., *Kampot Central Market*                                |
 |                  | `province`          | VARCHAR(50)       | NOT NULL                             | Location: Kampot, Battambang                                |
 |                  | `district`          | VARCHAR(50)       | NOT NULL                             | District name                                                |
-|                  | `latitude`          | DECIMAL(10,6)     | NULLABLE                             | GPS coordinate (for Map Integration feature)                 |
+|                  | `latitude`          | DECIMAL(10,6)     | NULLABLE                             | GPS coordinate (for Map Integration)                         |
 |                  | `longitude`         | DECIMAL(10,6)     | NULLABLE                             | GPS coordinate                                               |
 | **crops**        | `crop_id`           | INT               | PK, AUTO_INCREMENT                   | Product Catalog — **1:N** to `price_records` & `alerts`     |
 |                  | `crop_name`         | VARCHAR(100)      | NOT NULL                             | e.g., *Rice, Corn, Mango*                                    |
@@ -30,25 +35,28 @@
 |                  | `target_price`      | DECIMAL(10,2)     | NOT NULL                             | Price threshold                                              |
 |                  | `alert_type`        | ENUM('below','above') | NOT NULL                        | Trigger condition                                            |
 |                  | `is_active`         | BOOLEAN           | DEFAULT TRUE                         | Alert status                                                 |
-| **buyers**       | `buyer_id`          | INT               | PK, AUTO_INCREMENT                   | Verified Buyer Directory — **1:N** to transactions           |
+| **buyers**       | `buyer_id`          | INT               | PK, AUTO_INCREMENT                   | Verified Buyer Directory — **1:N** to `transactions`         |
 |                  | `company_name`      | VARCHAR(100)      | NOT NULL                             | Buyer business name                                          |
 |                  | `contact_person`    | VARCHAR(100)      | NOT NULL                             | Name of contact                                              |
 |                  | `phone`             | VARCHAR(20)       | UNIQUE, NOT NULL                     | Verified contact                                             |
 |                  | `location`          | VARCHAR(100)      | NOT NULL                             | Operating area                                               |
-| **weather_logs** | `weather_id`        | INT               | PK, AUTO_INCREMENT                   | Weather Alerts — linked to `markets`/location               |
-|                  | `location_id`       | INT               | FK → markets.market_id               | Area forecast applies to                                     |
+| **weather_logs** | `weather_id`        | INT               | PK, AUTO_INCREMENT                   | Weather Alerts — linked to `markets`                         |
+|                  | `market_id`         | INT               | FK → markets.market_id, NOT NULL     | Area forecast applies to                                     |
 |                  | `forecast_date`     | DATE              | NOT NULL                             | Date of forecast                                             |
 |                  | `condition`         | VARCHAR(50)       | NOT NULL                             | Rain / Sunny / Storm / etc.                                  |
 |                  | `warning_level`     | ENUM('none','low','medium','high') | NOT NULL | Risk level for harvesting                                    |
+| **transactions** | `transaction_id`    | INT               | PK, AUTO_INCREMENT                   | Records sales — linked to `buyers`                           |
+|                  | `buyer_id`          | INT               | FK → buyers.buyer_id, NOT NULL      | Foreign Key: which buyer                                     |
 
 ---
 
-## Relationship Summary
-- **1-to-Many**: `users` → `alerts`; `markets` → `price_records`; `crops` → `price_records`; `crops` → `alerts`
-- **Many-to-1**: `price_records` → `crops`, `markets`
-- **Foreign Keys**: Defined with `ON UPDATE CASCADE` / `ON DELETE RESTRICT`
+### Relationship Rules
+- **1-to-Many**: 
+  `users` → `alerts`; 
+  `markets` → `price_records`, `weather_logs`; 
+  `crops` → `price_records`, `alerts`; 
+  `buyers` → `transactions`
+- **Foreign Keys**: Configured with `ON UPDATE CASCADE` / `ON DELETE RESTRICT`
 
----
 
-## Physical ERD Diagram
-*(Upload your diagram image here — drag & drop the `.png`/.`.jpg` file directly)*
+<img width="6616" height="3367" alt="Database Integration Model-2026-05-30-080748" src="https://github.com/user-attachments/assets/d3aa70b9-f385-40af-bd56-6c192fd8ff9f" />
