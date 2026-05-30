@@ -1,6 +1,4 @@
 # Meeting Minutes Log
-
-# Meeting Minutes Log
 ## Week 8: [05/30/2026] Milestone Deliverables & Compliance Review
 
 * **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
