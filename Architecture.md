@@ -79,6 +79,13 @@ Receive Telegram Webhook Update
     │
     └── src/handlers/message_handler.py (Router)
         │
+        ├── [Command: /start & Registration]
+        │   ├── Pass user data to database state manager
+        │   ├── app.py (DB Helper Functions)
+        │   │   ├── Executes INSERT/UPDATE for user name & phone
+        │   │   └── Manages user sessions in memory cache safely
+        │   └── Router asks user for next step (Name -> Phone)
+        │
         ├── [Command: /weather]
         │   ├── Pass request to network service
         │   ├── src/services/weather_service.py 
