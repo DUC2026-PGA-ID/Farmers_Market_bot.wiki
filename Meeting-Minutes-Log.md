@@ -1,4 +1,45 @@
 # Meeting Minutes Log
+
+## Week 9: [06/06/2026] Milestone Deliverables
+* **Attending:** SOK SOVANRITH, HENG MINOU, SENG KOEMNAN, REAM RITHY, ROEUNG BUNHENG
+* **Status:** Phase 2 – Week 9 Technical Checkpoint Preparation
+---
+### Decisions Made
+- Agreed to refactor the monolithic `app.py` file into a clean **separation of concerns** by creating `src/handlers/` (for chat message logic) and `src/services/` (for business logic and network calls) to satisfy **Requirement 1 – Repository Structure Verification**.
+- Agreed to add a `/weather` command that calls the **Open-Meteo live API** (free, no API key required) to fetch real-time weather data for Phnom Penh, to satisfy **Requirement 2 – Live Third-Party API Integration**.
+- Agreed that all API and database calls must be wrapped in proper `try/except` blocks so the bot sends a clean error message to users without ever crashing the server, to satisfy **Requirement 3 – Exception Verification**.
+- Agreed that **SENG KOEMNAN** (Project Manager) is responsible for updating the GitHub Project Board with Sprint 4 cards before the lab session ends, to satisfy **Requirement 4 – Agile Progress Verification**.
+---
+### Action Items
+* **SENG KOEMNAN** *(Project Manager)*
+  - Oversee and coordinate all Week 9 deliverables across the team
+  - Update GitHub Project Board — create Sprint 4 task cards, assign them to each developer, and move cards to the correct columns before the checkpoint
+* **ROEUNG BUNHENG** *(Lead Developer)*
+  - Refactor `app.py` — move all state machine and chat handlers into `src/handlers/message_handler.py`
+  - Create `src/services/weather_service.py` — implement the live Open-Meteo API call with a 5-second timeout and error handling
+  - Push all changes to GitHub `main` branch
+* **SOK SOVANRITH** *(Database Architect)*
+  - Create `src/services/catalog_service.py` — move the `get_all_crops()` database query out of `app.py` into the service layer
+  - Verify that the `crops` table in the cloud database contains the correct sample data
+* **HENG MINOU** *(QA / Tester)*
+  - Test all bot commands live in Telegram: `/start`, `/view_catalog`, `/weather`
+  - Simulate a failed API call and verify the bot returns a clean, user-friendly error message without crashing
+  - Report any bugs found to ROEUNG BUNHENG for fixing
+* **REAM RITHY** *(Technical Support)*
+  - Assist team with any deployment issues on Render after code changes are pushed
+  - Verify the Telegram webhook is still correctly connected after the new code is deployed
+  - Ensure UptimeRobot is still pinging the `/health` endpoint to keep the bot alive 24/7
+---
+### Discussion Notes
+- The team reviewed the current `app.py` (787 lines) and confirmed all business logic, database queries, and message handlers are currently mixed in one file — refactoring is required to pass the instructor's structure check.
+- **Open-Meteo** was selected as the third-party API because it is 100% free, requires no registration or API key, and returns live weather data that directly relates to the agricultural domain of the Farmers Market Bot project.
+- The team confirmed that the existing Flask webhook handler already has a top-level `try/except` to prevent server crashes, and this will be demonstrated to the instructor during the Exception Verification demo.
+- All code changes will be automatically tested by the existing **GitHub Actions CI pipeline** (set up in Week 8) when pushed to `main`.
+
+
+
+
+
 ## Week 8: [05/30/2026] Milestone Deliverables & Compliance Review
 
 * **Attending:** [SOK SOVANRITH], [HENG MINOU], [SENG KOEMNAN], [REAM RITHY], [ROEUNG Bunheng]
